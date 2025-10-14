@@ -29,6 +29,7 @@ I am an eighth semester student of Systems Engineering at UCEVA located in Colom
 ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)&nbsp;
 ![JavaScript](https://img.shields.io/badge/JavaScript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=F7DF1E)&nbsp;
 ![Python](https://img.shields.io/badge/Python-%2314354C.svg?style=for-the-badge&logo=python&logoColor=white)&nbsp;
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)&nbsp;
 
 #### 🎨 Frontend Development
 
@@ -74,8 +75,8 @@ I am an eighth semester student of Systems Engineering at UCEVA located in Colom
 
 #### 🛡️ Cybersecurity
 
-![kali linux](https://img.shields.io/badge/Kali_Linux-557C94?logo=kali-linux&logoColor=white)&nbsp;
-![metasploitable](https://img.shields.io/badge/Metasploit-5076A3?logo=metasploit&logoColor=white)&nbsp;  
+![Kali Linux](https://img.shields.io/badge/Kali%20Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white)&nbsp;
+![Metasploit](https://img.shields.io/badge/Metasploit-2AABEE?style=for-the-badge&logo=metasploit&logoColor=white)&nbsp;
 
 #### 🖥️ Frameworks
 
