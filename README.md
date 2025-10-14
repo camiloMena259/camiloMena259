@@ -15,13 +15,11 @@
 </p>
 
 ---
-<picture><img src = "https://github.com/7oSkaaa/7oSkaaa/blob/main/Images/about_me.gif?raw=true" width = 50px></picture> About Me
+## <picture><img src = "https://github.com/7oSkaaa/7oSkaaa/blob/main/Images/about_me.gif?raw=true" width = 50px></picture>&nbsp;About Me
 
 
-- 👨‍💻 As an AI & Software Engineer, I'm constantly learning and exploring new technologies to improve my skills.
-- 💬 Ask me about my experience with Mobile Application Development, Machine Learning.
-- 🌱 I’m diving deeper into _[Machine Learning](https://www.coursera.org/browse/data-science/machine-learning)_ and _[AI](https://www.deeplearning.ai/)_
-
+I am an eighth semester student of Systems Engineering at UCEVA located in Colombia-Valle Del Cauca. I stand out for being responsible, calm and with initiative to contribute innovative ideas. I have knowledge in software, databases, web programming, cybersecurity, AI, servers, networks, mobile apps and project management. I am currently developing a facial recognition prototype with AI for assistance control. I am looking to apply and expand my skills in dynamic teams.
+- English level Intermediate (B2)
 ## 🛠 &nbsp;Tech Stack
 
 #### 🧠 Programming Languages
@@ -84,7 +82,7 @@
 ![OpenCV](https://img.shields.io/badge/OpenCV-27338e?logo=OpenCV&logoColor=white&style=for-the-badge)
 ![face_recognition](https://img.shields.io/badge/face_recognition-FF6C00?style=for-the-badge&logo=python&logoColor=white)
 
-### 💼 &nbsp;Contact Me
+## 💼 &nbsp;Contact Me
    
 <a href="https://www.linkedin.com/in/camilo-mena-76353535b/" target="blank"><img align="center" src="https://user-images.githubusercontent.com/88904952/234979284-68c11d7f-1acc-4f0c-ac78-044e1037d7b0.png" alt="linkedin" height="50" width="50" /></a>
 <a href="mailto:juancamilomena@gmail.com" target="blank"><img align="center" src="https://github.com/Mo-Alsehli/Mo-Alsehli/assets/98949843/6d935082-a6bb-4f5d-be13-87b821d8421c" alt="gmail" height="50" width="50"  /></a>
