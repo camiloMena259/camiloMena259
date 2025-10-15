@@ -19,7 +19,7 @@
 
 
 I am an eighth semester student of Systems Engineering at UCEVA located in Colombia-Valle Del Cauca. I stand out for being responsible, calm and with initiative to contribute innovative ideas. I have knowledge in software, databases, web programming, cybersecurity, AI, servers, networks, mobile apps and project management. I am currently developing a facial recognition prototype with AI for assistance control. I am looking to apply and expand my skills in dynamic teams.
-- English level Intermediate (B2)
+- English level Intermediate (B1)
 ## 🛠 &nbsp;Tech Stack
 
 #### 🧠 Programming Languages
