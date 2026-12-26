@@ -15,24 +15,24 @@
 
   <br/><br/>
 
-  📍 Tuluá, Colombia &nbsp; • &nbsp; 🌐 English B1
+  <img src="https://api.iconify.design/lucide/map-pin.svg?color=%2358A6FF" width="15" height="15" alt="Location"/> Tuluá, Colombia &nbsp; • &nbsp; <img src="https://api.iconify.design/lucide/globe.svg?color=%2358A6FF" width="15" height="15" alt="Language"/> English B1
 
 </div>
 
 ---
 
-## 👨‍💻 About Me
+## <img src="https://api.iconify.design/lucide/terminal.svg?color=%2358A6FF" width="22" height="22" alt=""/> About Me
 
 Systems Engineering student at **UCEVA**, currently pursuing a postgraduate specialization in Telematics Systems (Digital Transformation). Focused on **Linux administration, IT infrastructure, DevOps, and backend development**, with hands-on experience taking applications from code and databases to production servers.
 
-- 🐧 **Linux & Containers:** Server administration, Docker Compose, Nginx, and SSL/TLS.
-- ⚙️ **DevOps & Automation:** CI/CD pipelines, Bash scripting, and log-based troubleshooting.
-- 🐍 **Backend & Data:** REST APIs with Python (FastAPI/Flask) and PostgreSQL.
-- 🌐 **Networking & Security:** TCP/IP, DNS, access controls, and Cloudflare.
+- <img src="https://cdn.simpleicons.org/linux/FCC624" width="15" height="15" alt=""/> **Linux & Containers:** Server administration, Docker Compose, Nginx, and SSL/TLS.
+- <img src="https://api.iconify.design/lucide/settings.svg?color=%2358A6FF" width="15" height="15" alt=""/> **DevOps & Automation:** CI/CD pipelines, Bash scripting, and log-based troubleshooting.
+- <img src="https://cdn.simpleicons.org/python/3776AB" width="15" height="15" alt=""/> **Backend & Data:** REST APIs with Python (FastAPI/Flask) and PostgreSQL.
+- <img src="https://api.iconify.design/lucide/globe.svg?color=%2358A6FF" width="15" height="15" alt=""/> **Networking & Security:** TCP/IP, DNS, access controls, and Cloudflare.
 
 ---
 
-## 💼 Experience
+## <img src="https://api.iconify.design/lucide/briefcase.svg?color=%2358A6FF" width="22" height="22" alt=""/> Experience
 
 ### Unidad Central del Valle del Cauca — UCEVA
 
@@ -49,7 +49,7 @@ Systems Engineering student at **UCEVA**, currently pursuing a postgraduate spec
 
 ---
 
-## 🛠️ Technical Skills
+## <img src="https://api.iconify.design/lucide/wrench.svg?color=%2358A6FF" width="22" height="22" alt=""/> Technical Skills
 
 ### Infrastructure & DevOps
 
@@ -102,31 +102,31 @@ Systems Engineering student at **UCEVA**, currently pursuing a postgraduate spec
 
 ---
 
-## 🚀 Featured Projects
+## <img src="https://api.iconify.design/lucide/rocket.svg?color=%2358A6FF" width="22" height="22" alt=""/> Featured Projects
 
-### 🐳 Linux Infrastructure & App Deployment
+### <img src="https://cdn.simpleicons.org/docker/2496ED" width="18" height="18" alt=""/> Linux Infrastructure & App Deployment
 Containerized web app deployment and Linux server administration with Docker Compose, Nginx reverse proxies, SSL/TLS, access control, and log monitoring.  
 **Tech:** Linux · Docker · Nginx · Bash · PostgreSQL
 
-### 🏋️ FORTE — Gym Management Platform
+### <img src="https://api.iconify.design/lucide/dumbbell.svg?color=%2358A6FF" width="18" height="18" alt=""/> FORTE — Gym Management Platform
 Full-stack platform for managing memberships, payments, and AI-assisted workout/meal plans, featuring RBAC, database migrations, and CI testing.  
 **Tech:** FastAPI · React · PostgreSQL · GitHub Actions · Alembic
 
-### 📷 Facial Recognition Attendance System
+### <img src="https://api.iconify.design/lucide/camera.svg?color=%2358A6FF" width="18" height="18" alt=""/> Facial Recognition Attendance System
 Automated classroom attendance via facial recognition and mobile integration. Reduced check-in time from 40 min to 10–15 min per class in a ~50-student pilot.  
 **Tech:** Python · OpenCV · Flask · Flutter · PostgreSQL · Linux
 
-### 💰 Family Finance Management Platform
+### <img src="https://api.iconify.design/lucide/wallet.svg?color=%2358A6FF" width="18" height="18" alt=""/> Family Finance Management Platform
 Multi-user household budget and expense tracker combining a Telegram bot webhook with a serverless web dashboard.  
 **Tech:** Cloudflare Workers · D1 · Telegram Bot API
 
-### 🔗 MiTap — Dynamic QR & NFC Management
+### <img src="https://api.iconify.design/lucide/link.svg?color=%2358A6FF" width="18" height="18" alt=""/> MiTap — Dynamic QR & NFC Management
 Web app to manage Google review links via dynamic QR codes and NFC tags, allowing URL updates without replacing physical tags.  
 **Tech:** Cloudflare · Web Development · QR · NFC
 
 ---
 
-## 🎓 Education
+## <img src="https://api.iconify.design/lucide/graduation-cap.svg?color=%2358A6FF" width="22" height="22" alt=""/> Education
 
 - **Postgraduate Specialization in Telematics Systems (Digital Transformation)** — UCEVA · *2026 – 2027 (In progress)*
 - **Systems Engineering** — UCEVA · *2022 – 2027 (In progress)*
@@ -134,7 +134,7 @@ Web app to manage Google review links via dynamic QR codes and NFC tags, allowin
 
 ---
 
-## 🤝 Let's Connect
+## <img src="https://api.iconify.design/lucide/send.svg?color=%2358A6FF" width="22" height="22" alt=""/> Let's Connect
 
 Open to opportunities in **Linux administration, IT infrastructure, DevOps, and backend development**.
 
