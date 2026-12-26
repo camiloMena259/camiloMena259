@@ -23,46 +23,29 @@
 
 ## 👨‍💻 About Me
 
-I'm a Systems Engineering student at **Unidad Central del Valle del Cauca (UCEVA)**, currently pursuing a postgraduate specialization in Telematics Systems with a focus on Digital Transformation.
+Systems Engineering student at **UCEVA**, currently pursuing a postgraduate specialization in Telematics Systems (Digital Transformation). Focused on **Linux administration, IT infrastructure, DevOps, and backend development**, with hands-on experience taking applications from code and databases to production servers.
 
-My work focuses on **Linux administration, IT infrastructure, DevOps practices and backend development**.
-
-I have hands-on experience deploying applications, managing Linux servers, automating workflows and developing software that supports financial, academic and administrative processes.
-
-I enjoy understanding how systems work, from application development and databases to infrastructure and production deployments.
-
-- 🐧 Linux server administration and troubleshooting.
-- 🐳 Containerization and application deployment.
-- ⚙️ Process automation and continuous integration.
-- 🌐 Networking and infrastructure security.
-- 🐍 Backend development and REST APIs.
-- 📚 Currently expanding my knowledge of cloud infrastructure and DevOps.
+- 🐧 **Linux & Containers:** Server administration, Docker Compose, Nginx, and SSL/TLS.
+- ⚙️ **DevOps & Automation:** CI/CD pipelines, Bash scripting, and log-based troubleshooting.
+- 🐍 **Backend & Data:** REST APIs with Python (FastAPI/Flask) and PostgreSQL.
+- 🌐 **Networking & Security:** TCP/IP, DNS, access controls, and Cloudflare.
 
 ---
 
-## 💼 Professional Experience
+## 💼 Experience
 
 ### Unidad Central del Valle del Cauca — UCEVA
 
-**Systems Engineering Intern | IT Infrastructure & Software Development**
+**Systems Engineering Intern | IT Infrastructure & Software Development** · *July 2026 – Present*
 
-*July 2026 – Present*
+- Administered 3 Linux servers and deployed containerized apps with reverse proxies, SSL/TLS, and access controls.
+- Contributed to 7 institutional systems (5 in production) using Python, FastAPI, React, and PostgreSQL.
+- Diagnosed infrastructure and application issues through log analysis and managed database migrations.
 
-- Administered three Linux servers and deployed containerized applications.
-- Contributed to seven institutional software systems, five of which reached production.
-- Configured reverse proxies, domains, SSL/TLS certificates and access controls.
-- Diagnosed application and infrastructure issues through log analysis.
-- Developed REST APIs and web applications using Python, FastAPI and React.
-- Designed PostgreSQL databases and managed database migrations.
+**Systems Engineering Teaching Assistant | IT Office** · *February 2026 – June 2026*
 
-**Systems Engineering Teaching Assistant | Information Technology Office**
-
-*February 2026 – June 2026*
-
-- Co-developed a facial recognition system for academic attendance tracking.
-- Configured and maintained Linux-based application services.
-- Integrated Python REST APIs with a Flutter mobile application.
-- Helped reduce attendance registration time by up to 75% during pilot testing.
+- Co-developed a facial recognition attendance system integrated with a Flutter app via Python REST APIs.
+- Maintained Linux-based application services, reducing attendance registration time by up to 75% in pilot tests.
 
 ---
 
@@ -89,7 +72,7 @@ I enjoy understanding how systems work, from application development and databas
 ![Kali Linux](https://img.shields.io/badge/Kali_Linux-161B22?style=for-the-badge&logo=kalilinux&logoColor=557C94)
 ![VirtualBox](https://img.shields.io/badge/VirtualBox-161B22?style=for-the-badge&logo=virtualbox&logoColor=58A6FF)
 
-### Backend Development
+### Backend & Databases
 
 ![Python](https://img.shields.io/badge/Python-161B22?style=for-the-badge&logo=python&logoColor=3776AB)
 ![FastAPI](https://img.shields.io/badge/FastAPI-161B22?style=for-the-badge&logo=fastapi&logoColor=009688)
@@ -97,15 +80,12 @@ I enjoy understanding how systems work, from application development and databas
 ![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-161B22?style=for-the-badge&logo=sqlalchemy&logoColor=D71F00)
 ![Alembic](https://img.shields.io/badge/Alembic-161B22?style=for-the-badge)
 ![REST API](https://img.shields.io/badge/REST_API-161B22?style=for-the-badge&logo=postman&logoColor=FF6C37)
-
-### Databases
-
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-161B22?style=for-the-badge&logo=postgresql&logoColor=4169E1)
 ![MySQL](https://img.shields.io/badge/MySQL-161B22?style=for-the-badge&logo=mysql&logoColor=4479A1)
 ![Redis](https://img.shields.io/badge/Redis-161B22?style=for-the-badge&logo=redis&logoColor=FF4438)
 ![SQLite](https://img.shields.io/badge/SQLite-161B22?style=for-the-badge&logo=sqlite&logoColor=58A6FF)
 
-### Frontend & Mobile Development
+### Frontend, Mobile & Others
 
 ![React](https://img.shields.io/badge/React-161B22?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![TypeScript](https://img.shields.io/badge/TypeScript-161B22?style=for-the-badge&logo=typescript&logoColor=3178C6)
@@ -114,9 +94,6 @@ I enjoy understanding how systems work, from application development and databas
 ![Vite](https://img.shields.io/badge/Vite-161B22?style=for-the-badge&logo=vite&logoColor=646CFF)
 ![Flutter](https://img.shields.io/badge/Flutter-161B22?style=for-the-badge&logo=flutter&logoColor=02569B)
 ![Dart](https://img.shields.io/badge/Dart-161B22?style=for-the-badge&logo=dart&logoColor=0175C2)
-
-### Additional Technologies
-
 ![Java](https://img.shields.io/badge/Java-161B22?style=for-the-badge&logo=openjdk&logoColor=ED8B00)
 ![C++](https://img.shields.io/badge/C%2B%2B-161B22?style=for-the-badge&logo=cplusplus&logoColor=00599C)
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-161B22?style=for-the-badge&logo=springboot&logoColor=6DB33F)
@@ -127,98 +104,39 @@ I enjoy understanding how systems work, from application development and databas
 
 ## 🚀 Featured Projects
 
-### 🐳 Linux Infrastructure & Application Deployment
-
-Deployment and administration of containerized web applications
-in Linux environments.
-
-- Container orchestration with Docker Compose.
-- Reverse proxy configuration and SSL/TLS management.
-- Application logging and troubleshooting.
-- Server administration and access control.
-
-**Technologies:** Linux · Docker · Nginx · Bash · PostgreSQL
-
----
+### 🐳 Linux Infrastructure & App Deployment
+Containerized web app deployment and Linux server administration with Docker Compose, Nginx reverse proxies, SSL/TLS, access control, and log monitoring.  
+**Tech:** Linux · Docker · Nginx · Bash · PostgreSQL
 
 ### 🏋️ FORTE — Gym Management Platform
-
-A web platform designed to manage gym memberships, payments,
-personalized workouts and training progress.
-
-- Role-based access control.
-- AI-assisted workout and meal planning.
-- Automated testing with GitHub Actions.
-- Database migrations and REST API development.
-
-**Technologies:** FastAPI · React · PostgreSQL · GitHub Actions · Alembic
-
----
+Full-stack platform for managing memberships, payments, and AI-assisted workout/meal plans, featuring RBAC, database migrations, and CI testing.  
+**Tech:** FastAPI · React · PostgreSQL · GitHub Actions · Alembic
 
 ### 📷 Facial Recognition Attendance System
-
-An academic project developed to automate classroom attendance
-through facial recognition.
-
-During pilot testing with approximately 50 students, attendance
-registration time decreased from 40 minutes to 10–15 minutes per class.
-
-- Facial recognition and image processing.
-- Mobile application integration.
-- Linux server deployment.
-- Attendance tracking and reporting.
-
-**Technologies:** Python · OpenCV · Flask · Flutter · PostgreSQL · Linux
-
----
+Automated classroom attendance via facial recognition and mobile integration. Reduced check-in time from 40 min to 10–15 min per class in a ~50-student pilot.  
+**Tech:** Python · OpenCV · Flask · Flutter · PostgreSQL · Linux
 
 ### 💰 Family Finance Management Platform
-
-A multi-user financial management platform integrating a Telegram
-bot with a web dashboard.
-
-- Income and expense tracking.
-- Household and budget management.
-- Telegram webhook integration.
-- Serverless application deployment.
-
-**Technologies:** Cloudflare Workers · D1 · Telegram Bot API
-
----
+Multi-user household budget and expense tracker combining a Telegram bot webhook with a serverless web dashboard.  
+**Tech:** Cloudflare Workers · D1 · Telegram Bot API
 
 ### 🔗 MiTap — Dynamic QR & NFC Management
-
-A web application for managing Google review links through
-dynamic QR codes and NFC tags.
-
-The platform allows users to update destination URLs without
-replacing physical tags.
-
-**Technologies:** Cloudflare · Web Development · QR · NFC
+Web app to manage Google review links via dynamic QR codes and NFC tags, allowing URL updates without replacing physical tags.  
+**Tech:** Cloudflare · Web Development · QR · NFC
 
 ---
 
 ## 🎓 Education
 
-**Systems Engineering**  
-Unidad Central del Valle del Cauca — UCEVA  
-2022 – 2027 · In progress
-
-**Postgraduate Specialization in Telematics Systems**  
-Digital Transformation  
-Unidad Central del Valle del Cauca — UCEVA  
-2026 – 2027 · In progress
-
-**Software Programming Technician**  
-Servicio Nacional de Aprendizaje — SENA  
-2019 – 2021
+- **Postgraduate Specialization in Telematics Systems (Digital Transformation)** — UCEVA · *2026 – 2027 (In progress)*
+- **Systems Engineering** — UCEVA · *2022 – 2027 (In progress)*
+- **Software Programming Technician** — SENA · *2019 – 2021*
 
 ---
 
 ## 🤝 Let's Connect
 
-I'm interested in opportunities related to Linux administration,
-IT infrastructure, DevOps and backend development.
+Open to opportunities in **Linux administration, IT infrastructure, DevOps, and backend development**.
 
 <p align="left">
   <a href="https://www.linkedin.com/in/juan-camilo-mena-ceron-76353535b/">
