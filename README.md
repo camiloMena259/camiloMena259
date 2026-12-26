@@ -1,85 +1,234 @@
 <div align="center">
-   <img width=100% src=https://capsule-render.vercel.app/api?type=waving&height=100&color=gradient&reversal=true />
+
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=160&color=0:0D1117,50:1E3A5F,100:2563EB&section=header&text=Juan%20Camilo%20Mena&fontSize=38&fontColor=FFFFFF&fontAlignY=38&animation=fadeIn" alt="Juan Camilo Mena"/>
+
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=19&duration=3500&pause=1000&color=58A6FF&center=true&vCenter=true&width=520&lines=Linux+System+Administrator;IT+Infrastructure+%26+DevOps;Backend+Developer;Automation+%26+Networking" alt="Professional profile"/>
+
+  <br/>
+
+  <a href="https://www.linkedin.com/in/juan-camilo-mena-ceron-76353535b/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+  <a href="mailto:juancamilomena@gmail.com">
+    <img src="https://img.shields.io/badge/Email-30363D?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+  </a>
+
+  <br/><br/>
+
+  📍 Tuluá, Colombia &nbsp; • &nbsp; 🌐 English B1
+
 </div>
 
-<h3 align="center">
-  Hi, I'm Juan Camilo Mena
-  <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28">
-</h3>
+---
 
-<p align="center">
-  <a href="https://github.com/DenverCoder1/readme-typing-svg"><img src="https://readme-typing-svg.herokuapp.com/?lines=Systems%20Engineer%20Student!;Software%20and%20database%20technician;Always%20learning%20new%20things&;ACfont=Fira%20Code&center=true&width=440&height=45"></a>
-</p>
-<p align="center">
-  <a href="https://github.com/camiloMena259/" align="center" ><img align="center"  alt="" src="https://visitor-badge.laobi.icu/badge?page_id=camiloMena259"></a>
-</p>
+## 👨‍💻 About Me
+
+I'm a Systems Engineering student at **Unidad Central del Valle del Cauca (UCEVA)**, currently pursuing a postgraduate specialization in Telematics Systems with a focus on Digital Transformation.
+
+My work focuses on **Linux administration, IT infrastructure, DevOps practices and backend development**.
+
+I have hands-on experience deploying applications, managing Linux servers, automating workflows and developing software that supports financial, academic and administrative processes.
+
+I enjoy understanding how systems work, from application development and databases to infrastructure and production deployments.
+
+- 🐧 Linux server administration and troubleshooting.
+- 🐳 Containerization and application deployment.
+- ⚙️ Process automation and continuous integration.
+- 🌐 Networking and infrastructure security.
+- 🐍 Backend development and REST APIs.
+- 📚 Currently expanding my knowledge of cloud infrastructure and DevOps.
 
 ---
-## <picture><img src = "https://github.com/7oSkaaa/7oSkaaa/blob/main/Images/about_me.gif?raw=true" width = 50px></picture>&nbsp;About Me
 
+## 💼 Professional Experience
 
-I am an eighth semester student of Systems Engineering at UCEVA located in Colombia-Valle Del Cauca. I stand out for being responsible, calm and with initiative to contribute innovative ideas. I have knowledge in software, databases, web programming, cybersecurity, AI, servers, networks, mobile apps and project management. I am currently developing a facial recognition prototype with AI for assistance control. I am looking to apply and expand my skills in dynamic teams.
-- English level Intermediate (B1)
-## 🛠 &nbsp;Tech Stack
+### Unidad Central del Valle del Cauca — UCEVA
 
-#### 🧠 Programming Languages
+**Systems Engineering Intern | IT Infrastructure & Software Development**
 
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)&nbsp;
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white)&nbsp;
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)&nbsp;
-![Python](https://img.shields.io/badge/Python-%2314354C.svg?style=for-the-badge&logo=python&logoColor=white)&nbsp;
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)&nbsp;
+*July 2026 – Present*
 
-#### 🎨 Frontend Development
+- Administered three Linux servers and deployed containerized applications.
+- Contributed to seven institutional software systems, five of which reached production.
+- Configured reverse proxies, domains, SSL/TLS certificates and access controls.
+- Diagnosed application and infrastructure issues through log analysis.
+- Developed REST APIs and web applications using Python, FastAPI and React.
+- Designed PostgreSQL databases and managed database migrations.
 
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)&nbsp;
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)&nbsp;
-![Flutter](https://img.shields.io/badge/flutter-%2302569B.svg?style=for-the-badge&logo=flutter&logoColor=white)&nbsp;
+**Systems Engineering Teaching Assistant | Information Technology Office**
 
-#### ⚙️ Backend Development
+*February 2026 – June 2026*
 
-![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
+- Co-developed a facial recognition system for academic attendance tracking.
+- Configured and maintained Linux-based application services.
+- Integrated Python REST APIs with a Flutter mobile application.
+- Helped reduce attendance registration time by up to 75% during pilot testing.
 
-#### 🗄️ Database
+---
 
-![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white)&nbsp;
-[![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white&labelColor=101010)](#)&nbsp;
+## 🛠️ Technical Skills
 
-#### ☁️ DevOps
-![Docker](https://img.shields.io/badge/Docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)&nbsp;
-![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white)&nbsp;
+### Infrastructure & DevOps
 
-#### 💻 Platforms & Tools
+![Linux](https://img.shields.io/badge/Linux-161B22?style=for-the-badge&logo=linux&logoColor=FCC624)
+![Ubuntu](https://img.shields.io/badge/Ubuntu-161B22?style=for-the-badge&logo=ubuntu&logoColor=E95420)
+![Docker](https://img.shields.io/badge/Docker-161B22?style=for-the-badge&logo=docker&logoColor=2496ED)
+![Docker Compose](https://img.shields.io/badge/Docker_Compose-161B22?style=for-the-badge&logo=docker&logoColor=2496ED)
+![Nginx](https://img.shields.io/badge/Nginx-161B22?style=for-the-badge&logo=nginx&logoColor=00C853)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-161B22?style=for-the-badge&logo=githubactions&logoColor=2088FF)
+![Bash](https://img.shields.io/badge/Bash-161B22?style=for-the-badge&logo=gnubash&logoColor=4EAA25)
+![Git](https://img.shields.io/badge/Git-161B22?style=for-the-badge&logo=git&logoColor=F05032)
+![Cloudflare](https://img.shields.io/badge/Cloudflare-161B22?style=for-the-badge&logo=cloudflare&logoColor=F38020)
 
-![IntelliJ IDEA](https://img.shields.io/badge/IntelliJIDEA-000000.svg?style=for-the-badge&logo=intellij-idea&logoColor=white)&nbsp;
-![Visual Studio Code](https://img.shields.io/badge/Visual%20Studio%20Code-0078d7.svg?style=for-the-badge&logo=visual-studio-code&logoColor=white)&nbsp;
-![Visual Studio](https://img.shields.io/badge/Visual%20Studio-5C2D91.svg?style=for-the-badge&logo=visual-studio&logoColor=white)&nbsp;
-![Figma](https://img.shields.io/badge/Figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white)&nbsp;
-![Jira](https://img.shields.io/badge/jira-%230A0FFF.svg?style=for-the-badge&logo=jira&logoColor=white)&nbsp;
-![Slack](https://img.shields.io/badge/Slack-4A154B?style=for-the-badge&logo=slack&logoColor=white)
+### Networking & Security
 
-#### 🔄 Version Control
+![TCP/IP](https://img.shields.io/badge/TCP%2FIP-161B22?style=for-the-badge&logoColor=white)
+![DNS](https://img.shields.io/badge/DNS-161B22?style=for-the-badge)
+![SSL/TLS](https://img.shields.io/badge/SSL%2FTLS-161B22?style=for-the-badge&logo=letsencrypt&logoColor=FFB400)
+![Wireshark](https://img.shields.io/badge/Wireshark-161B22?style=for-the-badge&logo=wireshark&logoColor=1679A7)
+![Kali Linux](https://img.shields.io/badge/Kali_Linux-161B22?style=for-the-badge&logo=kalilinux&logoColor=557C94)
+![VirtualBox](https://img.shields.io/badge/VirtualBox-161B22?style=for-the-badge&logo=virtualbox&logoColor=58A6FF)
 
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)&nbsp;
-![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)&nbsp;
+### Backend Development
 
-#### 🐧 Operating Systems
+![Python](https://img.shields.io/badge/Python-161B22?style=for-the-badge&logo=python&logoColor=3776AB)
+![FastAPI](https://img.shields.io/badge/FastAPI-161B22?style=for-the-badge&logo=fastapi&logoColor=009688)
+![Flask](https://img.shields.io/badge/Flask-161B22?style=for-the-badge&logo=flask&logoColor=white)
+![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-161B22?style=for-the-badge&logo=sqlalchemy&logoColor=D71F00)
+![Alembic](https://img.shields.io/badge/Alembic-161B22?style=for-the-badge)
+![REST API](https://img.shields.io/badge/REST_API-161B22?style=for-the-badge&logo=postman&logoColor=FF6C37)
 
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)&nbsp;
+### Databases
 
-#### 🛡️ Cybersecurity
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-161B22?style=for-the-badge&logo=postgresql&logoColor=4169E1)
+![MySQL](https://img.shields.io/badge/MySQL-161B22?style=for-the-badge&logo=mysql&logoColor=4479A1)
+![Redis](https://img.shields.io/badge/Redis-161B22?style=for-the-badge&logo=redis&logoColor=FF4438)
+![SQLite](https://img.shields.io/badge/SQLite-161B22?style=for-the-badge&logo=sqlite&logoColor=58A6FF)
 
-![Kali Linux](https://img.shields.io/badge/Kali%20Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white)&nbsp;
-![Metasploit](https://img.shields.io/badge/Metasploit-2AABEE?style=for-the-badge&logo=metasploit&logoColor=white)&nbsp;
+### Frontend & Mobile Development
 
-#### 🖥️ Frameworks
+![React](https://img.shields.io/badge/React-161B22?style=for-the-badge&logo=react&logoColor=61DAFB)
+![TypeScript](https://img.shields.io/badge/TypeScript-161B22?style=for-the-badge&logo=typescript&logoColor=3178C6)
+![JavaScript](https://img.shields.io/badge/JavaScript-161B22?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-161B22?style=for-the-badge&logo=tailwindcss&logoColor=06B6D4)
+![Vite](https://img.shields.io/badge/Vite-161B22?style=for-the-badge&logo=vite&logoColor=646CFF)
+![Flutter](https://img.shields.io/badge/Flutter-161B22?style=for-the-badge&logo=flutter&logoColor=02569B)
+![Dart](https://img.shields.io/badge/Dart-161B22?style=for-the-badge&logo=dart&logoColor=0175C2)
 
-![OpenCV](https://img.shields.io/badge/OpenCV-27338e?logo=OpenCV&logoColor=white&style=for-the-badge)
-![face_recognition](https://img.shields.io/badge/face_recognition-FF6C00?style=for-the-badge&logo=python&logoColor=white)
+### Additional Technologies
 
-## 💼 &nbsp;Contact Me
-   
-<a href="https://www.linkedin.com/in/camilo-mena-76353535b/" target="blank"><img align="center" src="https://user-images.githubusercontent.com/88904952/234979284-68c11d7f-1acc-4f0c-ac78-044e1037d7b0.png" alt="linkedin" height="50" width="50" /></a>
-<a href="mailto:juancamilomena@gmail.com" target="blank"><img align="center" src="https://github.com/Mo-Alsehli/Mo-Alsehli/assets/98949843/6d935082-a6bb-4f5d-be13-87b821d8421c" alt="gmail" height="50" width="50"  /></a>
-  
+![Java](https://img.shields.io/badge/Java-161B22?style=for-the-badge&logo=openjdk&logoColor=ED8B00)
+![C++](https://img.shields.io/badge/C%2B%2B-161B22?style=for-the-badge&logo=cplusplus&logoColor=00599C)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-161B22?style=for-the-badge&logo=springboot&logoColor=6DB33F)
+![OpenCV](https://img.shields.io/badge/OpenCV-161B22?style=for-the-badge&logo=opencv&logoColor=5C3EE8)
+![NumPy](https://img.shields.io/badge/NumPy-161B22?style=for-the-badge&logo=numpy&logoColor=4DABCF)
+
+---
+
+## 🚀 Featured Projects
+
+### 🐳 Linux Infrastructure & Application Deployment
+
+Deployment and administration of containerized web applications
+in Linux environments.
+
+- Container orchestration with Docker Compose.
+- Reverse proxy configuration and SSL/TLS management.
+- Application logging and troubleshooting.
+- Server administration and access control.
+
+**Technologies:** Linux · Docker · Nginx · Bash · PostgreSQL
+
+---
+
+### 🏋️ FORTE — Gym Management Platform
+
+A web platform designed to manage gym memberships, payments,
+personalized workouts and training progress.
+
+- Role-based access control.
+- AI-assisted workout and meal planning.
+- Automated testing with GitHub Actions.
+- Database migrations and REST API development.
+
+**Technologies:** FastAPI · React · PostgreSQL · GitHub Actions · Alembic
+
+---
+
+### 📷 Facial Recognition Attendance System
+
+An academic project developed to automate classroom attendance
+through facial recognition.
+
+During pilot testing with approximately 50 students, attendance
+registration time decreased from 40 minutes to 10–15 minutes per class.
+
+- Facial recognition and image processing.
+- Mobile application integration.
+- Linux server deployment.
+- Attendance tracking and reporting.
+
+**Technologies:** Python · OpenCV · Flask · Flutter · PostgreSQL · Linux
+
+---
+
+### 💰 Family Finance Management Platform
+
+A multi-user financial management platform integrating a Telegram
+bot with a web dashboard.
+
+- Income and expense tracking.
+- Household and budget management.
+- Telegram webhook integration.
+- Serverless application deployment.
+
+**Technologies:** Cloudflare Workers · D1 · Telegram Bot API
+
+---
+
+### 🔗 MiTap — Dynamic QR & NFC Management
+
+A web application for managing Google review links through
+dynamic QR codes and NFC tags.
+
+The platform allows users to update destination URLs without
+replacing physical tags.
+
+**Technologies:** Cloudflare · Web Development · QR · NFC
+
+---
+
+## 🎓 Education
+
+**Systems Engineering**  
+Unidad Central del Valle del Cauca — UCEVA  
+2022 – 2027 · In progress
+
+**Postgraduate Specialization in Telematics Systems**  
+Digital Transformation  
+Unidad Central del Valle del Cauca — UCEVA  
+2026 – 2027 · In progress
+
+**Software Programming Technician**  
+Servicio Nacional de Aprendizaje — SENA  
+2019 – 2021
+
+---
+
+## 🤝 Let's Connect
+
+I'm interested in opportunities related to Linux administration,
+IT infrastructure, DevOps and backend development.
+
+<p align="left">
+  <a href="https://www.linkedin.com/in/juan-camilo-mena-ceron-76353535b/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+  <a href="mailto:juancamilomena@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-30363D?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Gmail"/>
+  </a>
+</p>
+
+<div align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=100&color=0:2563EB,50:1E3A5F,100:0D1117&section=footer" alt=""/>
+</div>
